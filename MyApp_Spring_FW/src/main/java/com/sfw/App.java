@@ -13,7 +13,11 @@ public class App
         ApplicationContext context = new ClassPathXmlApplicationContext("spring.xml");
 
         // Get the Aliens bean from the context and call the build method
-        Aliens aliens = context.getBean(Aliens.class);
-        aliens.build();
+        //Aliens aliens = context.getBean(Aliens.class);
+        Aliens aliens = (Aliens) context.getBean("aliens");
+        //aliens.build();
+
+
+        System.out.println("Aliens age is: " + aliens.getAge());
     }
 }

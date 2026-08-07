@@ -6,8 +6,20 @@
 
     <!-- bean definitions here -->
 
-    <bean id="alien" class="com.sfw.Aliens">
-       <!-- <property name="message" value="Hello, Spring!"/>-->
+    <bean id="aliens" class="com.sfw.Aliens">
+
+        <!-- setter injection: this is how we can set the properties of the bean -->
+       <!-- <property name="age" value="1000"/>-->
+
+        <!-- constructor injection: this is how we can set the properties of the bean -->
+        <!--<constructor-arg value="1500" />--> <!-- value is used to specify the value of the constructor argument -->
+        <!--<constructor-arg name="age" value="1500" />--> <!-- name is used to specify the name of the constructor argument, if multiple -->
+       <!-- <constructor-arg index="0" value="1500" />--> <!-- index is used to specify the order of the constructor arguments, if multiple -->
+
+        <!-- setter injection: this is how we can set the properties of the bean -->
+        <!--<property name="laptop" ref="laptop"/>-->
+
+        <constructor-arg ref="laptop" /> <!-- ref is used to specify the reference to another bean -->
     </bean>
     <bean id="laptop" class="com.sfw.Laptop">
     </bean>
