@@ -1,0 +1,22 @@
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+
+    <!-- autowiring: this is how we can set the properties of the bean automatically -->
+    <bean id="dev" class="com.sfw.Dev" autowire="byType">
+
+        <!-- setter injection: this is how we can set the properties of the bean -->
+        <!--<property name="com" ref="com"/>-->
+
+    </bean>
+    <bean id="com" class="com.sfw.Laptop">
+    </bean>
+
+   <!-- <bean id="desk" class="com.sfw.Desktop">
+    </bean>-->
+
+</beans>
