@@ -1,0 +1,19 @@
+package com.sfw;
+
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.support.ClassPathXmlApplicationContext;
+
+public class App
+{
+    public static void main( String[] args ) {
+
+
+        //applicationContext is an interface that provides the configuration for the application. It is used to get the beans defined in the spring.xml file.
+        // Load the spring.xml file and get the Aliens bean
+        ApplicationContext context = new ClassPathXmlApplicationContext("spring.xml");
+
+        // Get the Aliens bean from the context and call the build method
+        Aliens aliens = context.getBean(Aliens.class);
+        aliens.build();
+    }
+}
