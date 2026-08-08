@@ -2,6 +2,7 @@ package com.web.sb.SimpleWebApp.controller;
 
 import com.web.sb.SimpleWebApp.model.Product;
 import com.web.sb.SimpleWebApp.service.ProductService;
+import com.web.sb.SimpleWebApp.service.ProductService1;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 
@@ -10,7 +11,7 @@ import java.util.List;
 @RestController
 public class ProductController {
         @Autowired
-        ProductService productService;
+        ProductService1 productService;
 
        //@RequestMapping("/products", method = RequestMethod.GET) //this is equivalent to @GetMapping("/products")
         @GetMapping("/products")

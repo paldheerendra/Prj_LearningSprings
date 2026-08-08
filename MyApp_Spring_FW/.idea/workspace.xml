@@ -4,12 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e83b9ae4-daaf-4c5b-bb25-648d367075fc" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/../SimpleWebApp/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../SimpleWebApp/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../SimpleWebApp/src/main/java/com/web/sb/SimpleWebApp/HomeController.java" beforeDir="false" afterPath="$PROJECT_DIR$/../SimpleWebApp/src/main/java/com/web/sb/SimpleWebApp/controller/HomeController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../SimpleWebApp/src/main/java/com/web/sb/SimpleWebApp/LoginController.java" beforeDir="false" afterPath="$PROJECT_DIR$/../SimpleWebApp/src/main/java/com/web/sb/SimpleWebApp/controller/LoginController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../SimpleWebApp/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/../SimpleWebApp/src/main/resources/application.properties" afterDir="false" />
-    </list>
+    <list default="true" id="e83b9ae4-daaf-4c5b-bb25-648d367075fc" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
