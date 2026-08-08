@@ -1,4 +1,4 @@
-package com.web.sb.SimpleWebApp;
+package com.web.sb.SimpleWebApp.controller;
 
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
