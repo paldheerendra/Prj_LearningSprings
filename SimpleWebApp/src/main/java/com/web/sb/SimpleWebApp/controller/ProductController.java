@@ -19,7 +19,7 @@ public class ProductController {
             return productService.getProducts();
         }
 
-        @GetMapping("/products/{id}")
+        @GetMapping("/product/{id}")
         public Product getProductById(@PathVariable int id) {
             return productService.getProductById(id);
         }
@@ -37,7 +37,7 @@ public class ProductController {
             productService.updateProduct(id, product);
         }
 
-        @DeleteMapping("/products/{id}")
+        @DeleteMapping("/product/{id}")
         public void deleteProduct(@PathVariable int id) {
             // Logic to delete a product by ID
             productService.deleteProduct(id);
